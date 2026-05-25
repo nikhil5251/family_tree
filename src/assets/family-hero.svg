@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" role="img" aria-label="Abstract family tree background">
+  <defs>
+    <linearGradient id="sky" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#12324a"/>
+      <stop offset="0.48" stop-color="#2f6f68"/>
+      <stop offset="1" stop-color="#e68f68"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="74%" cy="24%" r="38%">
+      <stop offset="0" stop-color="#ffdca8" stop-opacity="0.95"/>
+      <stop offset="0.42" stop-color="#f2a06f" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#f2a06f" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="8"/>
+    </filter>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#sky)"/>
+  <rect width="1600" height="1000" fill="url(#sun)"/>
+  <path d="M0 694 C180 618 316 640 512 694 C710 750 878 738 1042 668 C1244 582 1414 598 1600 684 L1600 1000 L0 1000 Z" fill="#102f34" opacity="0.72"/>
+  <path d="M0 808 C186 746 330 750 504 804 C700 866 880 854 1054 782 C1246 704 1420 710 1600 784 L1600 1000 L0 1000 Z" fill="#091f28" opacity="0.78"/>
+  <g opacity="0.34" stroke="#ffe4bb" stroke-width="5" fill="none" stroke-linecap="round">
+    <path d="M780 750 L780 520"/>
+    <path d="M780 612 C700 588 640 540 600 470"/>
+    <path d="M780 598 C874 568 946 514 994 432"/>
+    <path d="M780 540 C746 486 736 430 750 372"/>
+    <path d="M780 548 C832 500 858 452 858 392"/>
+  </g>
+  <g filter="url(#soft)" opacity="0.9">
+    <circle cx="600" cy="470" r="42" fill="#f7c97f"/>
+    <circle cx="994" cy="432" r="48" fill="#e9785f"/>
+    <circle cx="750" cy="372" r="38" fill="#9bd0b8"/>
+    <circle cx="858" cy="392" r="34" fill="#f2d8a7"/>
+    <circle cx="780" cy="520" r="52" fill="#ffffff" opacity="0.5"/>
+  </g>
+  <g opacity="0.18" fill="#ffffff">
+    <circle cx="176" cy="170" r="5"/>
+    <circle cx="246" cy="252" r="3"/>
+    <circle cx="1330" cy="164" r="4"/>
+    <circle cx="1432" cy="280" r="3"/>
+    <circle cx="1164" cy="110" r="3"/>
+  </g>
+</svg>
